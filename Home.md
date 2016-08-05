@@ -1,6 +1,6 @@
 **Welcome to the g5 wiki!**
 
-Carlos González
+Carlos González  \n
 David Patiño 
 Santiago Rojas
 Juan Sebastian Prieto

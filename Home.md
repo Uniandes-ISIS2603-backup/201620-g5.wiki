@@ -2,7 +2,7 @@
 
 Carlos González  
 
-David Patiño  
+David Patiño (Líder)
 
 Santiago Rojas  
 

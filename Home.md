@@ -4,7 +4,7 @@ Carlos González
 
 David Patiño (Líder)
 
-Santiago Rojas  
+Santiago Rojas Herrera - s.rojas19@uniandes.edu.co 
 
 Juan Sebastian Prieto  
 

@@ -1,6 +1,6 @@
 ###**Welcome to the g5 wiki!**
 
-David Patiño *(Líder)*
+David Patiño **(Líder)**
 
 Carlos González  
 

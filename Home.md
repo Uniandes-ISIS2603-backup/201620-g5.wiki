@@ -9,6 +9,7 @@ Numero  |Nombre                 |Correo
 4   |Juan Sebastian Prieto |js.prieto10@uniandes.edu.co
 5   |Santiago Munera |sf.munera10@uniandes.edu.co
 
+
 ###**Implementación de los Servicios REST para el recurso “Biblioteca” de la aplicación Biblioteca del grupo de trabajo “G5”**
 
 
@@ -23,5 +24,10 @@ bibliotecas, obtener una biblioteca dado su identificador, cambiar la informaci�
 biblioteca dado un identificador y borrar una biblioteca dado su identificador.
 
 
-
-
+Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
+--------|--------------------|----------------------|-----------------|--------------------|-------------------
+**GET**|/bibliotecas|Lista de los registros de Biblioteca(READ)|||Colección de registros de Biblioteca
+**GET**|/bibliotecas/:id|Obtiene los atributos de una instancia de Biblioteca(READ) que tiene identificado id|@PathParam id:Identificador del registro||Atributos de la instancia de Biblioteca  
+**POST**|/bibliotecas|Crear una nueva instancia de la entidad Biblioteca(CREATE)||Atributos de la instancia de Biblioteca a crear|Instancia de Biblioteca creada, incluyendo su nuevo ID  
+**PUT**|/bibliotecas/:id|Actualiza una instancia de la entidad Biblioteca(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de Biblioteca|Instancia de Biblioteca actualizada 
+**DELETE**|/bibliotecas/:id|Borra instancia de Biblioteca en el servidor(DELETE)|@PathParam id:Identificador del registro||    

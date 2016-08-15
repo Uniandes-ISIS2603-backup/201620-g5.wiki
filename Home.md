@@ -11,7 +11,7 @@ Numero  |Nombre                 |Correo
 
 ###**DIAGRAMA DE CLASES DE LA APLICACION BIBLIOTECA DEL GRUPO DE TRABAJO "G5"**
 
-![](https://api.genmymodel.com/projects/97969647-fc1a-4269-af27-dbab74a144b0/diagrams/_rXkEUl2yEeaQF8q9ZsVYhQ/jpeg)
+https://api.genmymodel.com/projects/97969647-fc1a-4269-af27-dbab74a144b0/diagrams/_rXkEUl2yEeaQF8q9ZsVYhQ/jpeg
 
 ###**Implementación de los Servicios REST para el recurso “Biblioteca” de la aplicación Biblioteca del grupo de trabajo “G5”**
 

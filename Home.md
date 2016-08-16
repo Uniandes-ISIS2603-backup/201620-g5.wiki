@@ -66,3 +66,18 @@ BibliotecaDTO createBiblioteca( )|Crea una biblioteca con la información sumini
 BibliotecaDTO getBiblioteca(int id)|Retorna la biblioteca identificada con id
 BibliotecaDTO updateBiblioteca(int id,BibliotecaDTO b)|Actualiza la información de la biblioteca identificada con id
 void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
+
+
+###**Implementación de los Servicios REST para el recurso “Usuario” de la aplicación Biblioteca del grupo de trabajo “G5”**
+
+**USUARIO**
+
+|     Método  |      URI    |    Acción  |   Parámetros |    Cuerpo  |  Retorno    |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| **GET**   | /admin | Obtener la informacion de los usuarios |  |    | Lista de usuarios |
+| **GET**   | /admin/:nombre | Obtener la informacion del usuario   | @PathParam nombre: nombre del usuario |   | Atributos del usuario |
+| **POST** | /admin/:nombre | Crear un nuevo usuario |  | Atributos del nuevo usuario | Instancia del usuario creado
+| **PUT** | /admin/:nombre | Modifica la informacion del usuario (UPDATE) | @PathParam nombre: nombre del usuario |   | Atributos del usuario despues de su modificacion  | 
+| **DELETE** | /admin/:nombre | Borrar la informacion del usuario (DELETE) | @PathParam nombre: nombre del usuario |   |   | 
+
+

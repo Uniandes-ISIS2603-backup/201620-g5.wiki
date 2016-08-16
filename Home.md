@@ -122,7 +122,7 @@ Método  |Path                |Acción                |Parámetros       |Cuerpo
 La clase VideosResource tendrá entonces los siguientes métodos:
 
 Método     |Descripción                                      
------------------------|------------------  
+-----------|------------------  
 List&lt;VideosDTO&gt; getVideos( )|Retorna la lista de videos
 VideosDTO createVideo( )|Crea un video nuevo con la información suministrada por parámetro. Retorna el nuevo video.
 VideosDTO getVideo(int id)|Retorna el video identificado con id

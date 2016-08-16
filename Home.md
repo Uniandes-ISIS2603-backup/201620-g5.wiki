@@ -74,11 +74,11 @@ void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
 
 |     Método  |      URI    |    Acción  |   Parámetros |    Cuerpo  |  Retorno    |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **GET**   | /admin | Obtener la informacion de los usuarios |  |    | Lista de usuarios |
-| **GET**   | /admin/:nombre | Obtener la informacion del usuario   | @PathParam nombre: nombre del usuario |   | Atributos del usuario |
-| **POST** | /admin/:nombre | Crear un nuevo usuario |  | Atributos del nuevo usuario | Instancia del usuario creado
-| **PUT** | /admin/:nombre | Modifica la informacion del usuario (UPDATE) | @PathParam nombre: nombre del usuario |   | Atributos del usuario despues de su modificacion  | 
-| **DELETE** | /admin/:nombre | Borrar la informacion del usuario (DELETE) | @PathParam nombre: nombre del usuario |   |   | 
+| **GET**   | /usuario | Obtener la informacion de los usuarios |  |    | Lista de usuarios |
+| **GET**   | /usuario/:nombre | Obtener la informacion del usuario   | @PathParam nombre: nombre del usuario |   | Atributos del usuario |
+| **POST** | /usuario/:nombre | Crear un nuevo usuario |  | Atributos del nuevo usuario | Instancia del usuario creado
+| **PUT** | /usuario/:nombre | Modifica la informacion del usuario (UPDATE) | @PathParam nombre: nombre del usuario |   | Atributos del usuario despues de su modificacion  | 
+| **DELETE** | /usuario/:nombre | Borrar la informacion del usuario (DELETE) | @PathParam nombre: nombre del usuario |   |   | 
 
 
 ###**Implementación de los Servicios REST para el recurso “Reserva” de la aplicación Biblioteca del grupo de trabajo “G5”**

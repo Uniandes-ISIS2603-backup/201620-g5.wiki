@@ -81,15 +81,15 @@ void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
 | **DELETE** | /admin/:nombre | Borrar la informacion del usuario (DELETE) | @PathParam nombre: nombre del usuario |   |   | 
 
 
-###**Implementación de los Servicios REST para el recurso “Usuario” de la aplicación Biblioteca del grupo de trabajo “G5”**
+###**Implementación de los Servicios REST para el recurso “Reserva” de la aplicación Biblioteca del grupo de trabajo “G5”**
 
 **USUARIO**
 
 |     Método  |      URI    |    Acción  |   Parámetros |    Cuerpo  |  Retorno    |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **GET**   | /admin | Obtener la informacion de los usuarios |  |    | Lista de usuarios |
-| **GET**   | /admin/:nombre | Obtener la informacion del usuario   | @PathParam nombre: nombre del usuario |   | Atributos del usuario |
-| **POST** | /admin/:nombre | Crear un nuevo usuario |  | Atributos del nuevo usuario | Instancia del usuario creado
-| **PUT** | /admin/:nombre | Modifica la informacion del usuario (UPDATE) | @PathParam nombre: nombre del usuario |   | Atributos del usuario despues de su modificacion  | 
-| **DELETE** | /admin/:nombre | Borrar la informacion del usuario (DELETE) | @PathParam nombre: nombre del usuario |   |   | 
+| **GET**   | /Reservas | Obtener la informacion de todas las reservas |  |    | Lista de las reservas |
+| **GET**   | /Reservas/:idReserva | Obtener la informacion de la reserva  | @PathParam idReserva: id de la reserva  |   | Atributos de la reserva |
+| **POST** | /Reservas| Crear una nueva reserva |  | Atributos de la nueva reserva| Instancia de la nueva reserva
+| **PUT** | /Reservas/:idReserva | Modifica la informacion la reserva  (UPDATE) | @PathParam idReserva: id de la reserva |   | Atributos de la reserva que se modifico  | 
+| **DELETE** | /Reservas/:idReserva | Borrar la informacion de la reserva (DELETE) | @PathParam idReserva: id de la reserva |   |   | 
 

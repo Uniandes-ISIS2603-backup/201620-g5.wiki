@@ -18,7 +18,7 @@ Numero  |Nombre                 |Correo
 
 
 
-![](http://subefotos.com/ver/?68a92675bfc53a3ce24838892810d322o.png#codigos)
+![](http://subefotos.com/ver/?68a92675bfc53a3ce24838892810d322o.png)
 
 
 

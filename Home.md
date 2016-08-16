@@ -129,5 +129,24 @@ VideosDTO getVideo(int id)|Retorna el video identificado con id
 VideosDTO updateVideo(int id,VideosDTO b)|Actualiza la información del video identificado con id, retorna el video actualizado.
 void deleteVideo (int id)|Borra el video identificado por id
 
+### LIBRO
 
+Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
+--------|--------------------|----------------------|-----------------|--------------------|-------------------
+**GET**|/libros|Despliega una lista de los libros en la base de datos(READ)|||Colección de registros de libros
+**GET**|/libros/:id|Obtiene los atributos de una instancia de libros(READ) que tiene identificado id|@PathParam id:Identificador del registro||Atributos de la instancia de libros
+**POST**|/libros|Crear una nueva instancia de la entidad libros(CREATE)||Atributos de la instancia de libros a crear|Instancia de libros creada, incluyendo su nuevo ID  
+**PUT**|/libros/:id|Actualiza una instancia de la entidad libros(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de libros|Instancia de libros actualizada 
+**DELETE**|/libro/:id|Borra instancia de libros en el servidor(DELETE)|@PathParam id:Identificador del registro||    
+
+
+La clase librosResource tendrá como mètodos:
+
+Método     |Descripción                                      
+-----------|------------------  
+List&lt;libroDTO&gt; getlibros( )|Retorna la lista de libros
+librosDTO createLibro( )|Crea un video nuevo con la información suministrada por parámetro. Retorna el nuevo video.
+librosDTO getLibro(int id)|Retorna el video identificado con id
+librosDTO updateLibro(int id,librosDTO libro)| Cambia los atributos del libro con id
+void deleteLibro (int id)|Elimina el libro con id
 

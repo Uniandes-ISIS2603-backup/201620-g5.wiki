@@ -140,13 +140,13 @@ Método  |Path                |Acción                |Parámetros       |Cuerpo
 **DELETE**|/libro/:id|Borra instancia de libros en el servidor(DELETE)|@PathParam id:Identificador del registro||    
 
 
-La clase librosResource tendrá como mètodos:
+La clase LibroResource tendrá como mètodos:
 
 Método     |Descripción                                      
 -----------|------------------  
 List&lt;libroDTO&gt; getlibros( )|Retorna la lista de libros
-librosDTO createLibro( )|Crea un video nuevo con la información suministrada por parámetro. Retorna el nuevo video.
-librosDTO getLibro(int id)|Retorna el video identificado con id
-librosDTO updateLibro(int id,librosDTO libro)| Cambia los atributos del libro con id
+LibroDTO createLibro( )|Crea un video nuevo con la información suministrada por parámetro. Retorna el nuevo video.
+LibroDTO getLibro(int id)|Retorna el video identificado con id
+LibroDTO updateLibro(int id,librosDTO libro)| Cambia los atributos del libro con id
 void deleteLibro (int id)|Elimina el libro con id
 

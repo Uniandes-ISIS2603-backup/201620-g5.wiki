@@ -83,7 +83,7 @@ void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
 
 ###**Implementación de los Servicios REST para el recurso “Reserva” de la aplicación Biblioteca del grupo de trabajo “G5”**
 
-**USUARIO**
+**RESERVA**
 
 |     Método  |      URI    |    Acción  |   Parámetros |    Cuerpo  |  Retorno    |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |

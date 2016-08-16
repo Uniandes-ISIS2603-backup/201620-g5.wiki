@@ -93,3 +93,41 @@ void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
 | **PUT** | /Reservas/:idReserva | Modifica la informacion la reserva  (UPDATE) | @PathParam idReserva: id de la reserva |   | Atributos de la reserva que se modifico  | 
 | **DELETE** | /Reservas/:idReserva | Borrar la informacion de la reserva (DELETE) | @PathParam idReserva: id de la reserva |   |   | 
 
+
+###**Implementación de los Servicios REST para el recurso “Videos” de la aplicación Biblioteca del grupo de trabajo “G5”**
+
+
+El grupo requiere manejar mediante servicios REST los videos que cada biblioteca posee   
+
+y las distintas operaciones que la biblioteca debe tener con estos. Para ello,   
+
+se deben implementar requerimientos como: obtener un video específico de la biblioteca   
+
+dado su id, crear una nueva instancia de video (asignándole un id y sus atributos),  
+
+obtener todos los videos disponibles en la biblioteca, cambiar información de algún   
+
+de algún video dado su id y remover algún video de la biblioteca, dado su id.
+
+
+Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
+--------|--------------------|----------------------|-----------------|--------------------|-------------------
+**GET**|/videos|Lista de los registros de Videos(READ)|||Colección de registros de Videos
+**GET**|/videos/:id|Obtiene los atributos de una instancia de Videos(READ) que tiene identificado id|@PathParam id:Identificador del registro||Atributos de la instancia de Videos
+**POST**|/videos|Crear una nueva instancia de la entidad Videos(CREATE)||Atributos de la instancia de Videos a crear|Instancia de Videos creada, incluyendo su nuevo ID  
+**PUT**|/videos/:id|Actualiza una instancia de la entidad Videos(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de Videos|Instancia de Videos actualizada 
+**DELETE**|/bibliotecas/:id|Borra instancia de Videos en el servidor(DELETE)|@PathParam id:Identificador del registro||    
+
+
+La clase VideosResource tendrá entonces los siguientes métodos:
+
+Método  |Descripción                                      
+--------|-------------------  
+List&lt;VideosDTO&gt; getVideos( )|Retorna la lista de videos
+VideosDTO createVideo( )|Crea un video nuevo con la información suministrada por parámetro. Retorna el nuevo video.
+VideosDTO getVideo(int id)|Retorna el video identificado con id
+VideosDTO updateVideo(int id,VideosDTO b)|Actualiza la información del video identificado con id, retorna el video actualizado.
+void deleteVideo (int id)|Borra el video identificado por id
+
+
+

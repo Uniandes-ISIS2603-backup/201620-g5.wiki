@@ -137,7 +137,7 @@ Método  |Path                |Acción                |Parámetros       |Cuerpo
 **GET**|/libros/:id|Obtiene los atributos de una instancia de libros(READ) que tiene identificacion id|@PathParam id:Identificador del registro||Atributos de la instancia del libro
 **POST**|/libros|Crea una nueva instancia del recurso libros(CREATE)||Atributos de la instancia de libros a crear|Instancia de libros creada
 **PUT**|/libros/:id|Actualiza una instancia de la entidad libros(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de libros|Instancia de libros actualizada 
-**DELETE**|/libro/:id|Borra instancia de libros en el servidor(DELETE)|@PathParam id:Identificador del registro||    
+**DELETE**|/libros/:id|Borra instancia de libros en el servidor(DELETE)|@PathParam id:Identificador del registro||    
 
 
 **Métodos clase LibroResource:**

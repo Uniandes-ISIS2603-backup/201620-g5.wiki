@@ -134,13 +134,13 @@ void deleteVideo (int id)|Borra el video identificado por id
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|--------------------|----------------------|-----------------|--------------------|-------------------
 **GET**|/libros|Despliega una lista de los libros en la base de datos(READ)|||Colección de registros de libros
-**GET**|/libros/:id|Obtiene los atributos de una instancia de libros(READ) que tiene identificado id|@PathParam id:Identificador del registro||Atributos de la instancia de libros
-**POST**|/libros|Crear una nueva instancia de la entidad libros(CREATE)||Atributos de la instancia de libros a crear|Instancia de libros creada, incluyendo su nuevo ID  
+**GET**|/libros/:id|Obtiene los atributos de una instancia de libros(READ) que tiene identificacion id|@PathParam id:Identificador del registro||Atributos de la instancia del libro
+**POST**|/libros|Crea una nueva instancia del recurso libros(CREATE)||Atributos de la instancia de libros a crear|Instancia de libros creada
 **PUT**|/libros/:id|Actualiza una instancia de la entidad libros(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de libros|Instancia de libros actualizada 
 **DELETE**|/libro/:id|Borra instancia de libros en el servidor(DELETE)|@PathParam id:Identificador del registro||    
 
 
-La clase LibroResource tendrá como mètodos:
+**Métodos clase LibroResource:**
 
 Método     |Descripción                                      
 -----------|------------------  

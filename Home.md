@@ -36,6 +36,7 @@ Numero  |Nombre                 |Correo
 
 ###**Implementación de los Servicios REST para el recurso “Biblioteca” de la aplicación Biblioteca del grupo de trabajo “G5”**
 
+**Implementado por Santiago Múnera Dávila - sf.munera10@uniandes.edu.co**
 
 El grupo requiere diseñar servicios REST para una aplicación que maneja información
 

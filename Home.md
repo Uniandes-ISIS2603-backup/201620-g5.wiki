@@ -129,7 +129,9 @@ VideosDTO getVideo(int id)|Retorna el video identificado con id
 VideosDTO updateVideo(int id,VideosDTO b)|Actualiza la información del video identificado con id, retorna el video actualizado.
 void deleteVideo (int id)|Borra el video identificado por id
 
+###**Implementación de los Servicios REST para el recurso “Libros” de la aplicación Biblioteca del grupo de trabajo “G5”**
 ### LIBRO
+**Implementado por Santiago Rojas Herrera - s.rojas19@uniandes.edu.co**
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|--------------------|----------------------|-----------------|--------------------|-------------------

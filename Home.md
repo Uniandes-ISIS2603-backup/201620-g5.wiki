@@ -85,6 +85,7 @@ void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
 ###**Implementación de los Servicios REST para el recurso “Reserva” de la aplicación Biblioteca del grupo de trabajo “G5”**
 
 **RESERVA**
+** Implementado por David Patiño -d.patino12**
 
 |     Método  |      URI    |    Acción  |   Parámetros |    Cuerpo  |  Retorno    |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |

@@ -154,3 +154,11 @@ LibroDTO getLibro(int id)|Retorna el video identificado con id
 LibroDTO updateLibro(int id,librosDTO libro)| Cambia los atributos del libro con id
 void deleteLibro(int id)|Elimina el libro con id
 
+
+Nombre del escenario  |Reservar Libro                       
+--------|-----------------------|------------------------------
+Actor  |usuario de biblioteca
+Resumen|      
+       |**Curso básico de eventos**     
+       | 
+       | 

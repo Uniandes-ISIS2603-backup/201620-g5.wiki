@@ -3,7 +3,7 @@
 ### Integrantes del Grupo
 Numero  |Nombre                 |Correo              |Rol         
 --------|-----------------------|-------------------|--------------
-1   |David Patiño |d.patino12@uniandes.edu.co  |Líder principal y soporte
+1   |David Patiño |d.patino12@uniandes.edu.co  |Líder principal y de soporte
 2   |Carlos González       |ce.gonzalez13@uniandes.edu.co |Líder de desarrollo
 3   |Santiago Rojas Herrera      |s.rojas19@uniandes.edu.co |Líder de planeación
 4   |Juan Sebastian Prieto |js.prieto10@uniandes.edu.co  |Líder de diseño

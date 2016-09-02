@@ -1,7 +1,10 @@
+## Casos de uso por ACTORES
+###Multiples
+1. Reservar una sala, libro o video.
+2. Prestar una sala, libro o video.
+
 ### Usuario de la Biblioteca
 1. Registrarse a biblioteca.
-2. Reservar salas, libros y videos.
-3. Prestar salas, libros y videos.
 4. Prestar un libro via correo.
 5. Escribir una entrada en un blog.
 6. Editar una entrada de un blog redactada por el.
@@ -14,7 +17,6 @@
 ### Bibliotecario.
 1. Ver reservas activas de un libro particular.
 2. Ver los libros, videos y salas que estan en prestamo
-3. Realizar una reserva o un prestamo por un usuario.
 4. ver disponibilidad de libros, salas y videos
 5. Ver disponiblidad de un libro o un video en especifico.
 6. registrar un nuevo usuario

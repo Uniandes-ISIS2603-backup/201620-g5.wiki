@@ -1,19 +1,17 @@
-Usuario de la Biblioteca
-1. Reservar salas, libros y videos.
-1. Prestar salas, libros y videos.
-3. Prestar un libro via correo.
-4. Escribir una entrada en un blog.
-5. Editar una entrada de un blog redactada por el.
-6. Leer blogs de libros.
-7. Pagar multas de un libro que debe.
-8. pagar el envio del prestamo
-9. ver reservas y prestamos 
-10. cancelar una reserva 
+### Usuario de la Biblioteca
+1. Registrarse a biblioteca.
+2. Reservar salas, libros y videos.
+3. Prestar salas, libros y videos.
+4. Prestar un libro via correo.
+5. Escribir una entrada en un blog.
+6. Editar una entrada de un blog redactada por el.
+7. Leer blogs de libros.
+8. Pagar multas de un libro que debe.
+9. pagar el envio del prestamo.
+10. ver reservas y prestamos 
+11. cancelar una reserva 
 
-UsuarioNoRegistrado
-1. registrarse a biblioteca.
-
-Bibliotecario.
+### Bibliotecario.
 1. Ver reservas activas de un libro particular.
 2. Ver los libros, videos y salas que estan en prestamo
 3. Realizar una reserva o un prestamo por un usuario.
@@ -21,7 +19,7 @@ Bibliotecario.
 5. Ver disponiblidad de un libro o un video en especifico.
 6. registrar un nuevo usuario
 
-Administrador de biblioteca
+### Administrador de biblioteca
 1. crear y eliminar un blog de un libro
 2. ver todos los usuarios.
 3. editar un blog

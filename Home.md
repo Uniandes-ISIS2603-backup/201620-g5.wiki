@@ -1,13 +1,13 @@
 ###**Welcome to the g5 wiki!**
 
 ### Integrantes del Grupo
-Numero  |Nombre                 |Correo                       
---------|-----------------------|------------------------------
-1(líder)|David Patiño |d.patino12@uniandes.edu.co
-2   |Carlos González       |ce.gonzalez13@uniandes.edu.co 
-3   |Santiago Rojas Herrera      |s.rojas19@uniandes.edu.co 
-4   |Juan Sebastian Prieto |js.prieto10@uniandes.edu.co
-5   |Santiago Múnera |sf.munera10@uniandes.edu.co
+Numero  |Nombre                 |Correo              |Rol         
+--------|-----------------------|-------------------|--------------
+1   |David Patiño |d.patino12@uniandes.edu.co  |Líder principal y soporte
+2   |Carlos González       |ce.gonzalez13@uniandes.edu.co |Líder de desarrollo
+3   |Santiago Rojas Herrera      |s.rojas19@uniandes.edu.co |Líder de planeación
+4   |Juan Sebastian Prieto |js.prieto10@uniandes.edu.co  |Líder de diseño
+5   |Santiago Múnera |sf.munera10@uniandes.edu.co |Líder de proceso y calidad
 
 ###**DIAGRAMA DE CLASES DE LA APLICACION BIBLIOTECA DEL GRUPO DE TRABAJO "G5"**
 

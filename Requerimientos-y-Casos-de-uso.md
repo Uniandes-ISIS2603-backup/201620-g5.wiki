@@ -1,6 +1,6 @@
 Usuario de la Biblioteca
 1. Reservar salas, libros y videos.
-2. Prestar salas, libros y videos.
+1. Prestar salas, libros y videos.
 3. Prestar un libro via correo.
 4. Escribir una entrada en un blog.
 5. Editar una entrada de un blog redactada por el.

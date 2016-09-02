@@ -6,6 +6,10 @@ Usuario de la Biblioteca
 5. Editar una entrada de un blog redactada por el.
 6. Leer blogs de libros.
 7. Pagar multas de un libro que debe.
+8. pagar el envio del prestamo
+9. ver reservas y prestamos 
+10. cancelar una reserva 
+
 UsuarioNoRegistrado
 1. registrarse a biblioteca.
 
@@ -18,9 +22,12 @@ Bibliotecario.
 6. registrar un nuevo usuario
 
 Administrador de biblioteca
-1. crear y eliminar un blig de un libro
+1. crear y eliminar un blog de un libro
 2. ver todos los usuarios.
-3.editar un blog
+3. editar un blog
+4. ver todas las multas
+5. Registrar un recuso a una biblioteca,o virtual.
+
 
 
 

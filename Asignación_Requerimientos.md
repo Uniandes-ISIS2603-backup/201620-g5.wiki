@@ -1,8 +1,4 @@
-Biblioteca Santiago Múnera Dávila 
-RESERVA David Patiño
-LIBRO Santiago Rojas Herrera 
-USUARIO
-Videos
+
 |Id| Caso de Uso| Asignado a|Comentarios|
 |---|-----------|-----------|------------|
 |R1 |[R1_Crear sala para la bibloteca](R1_Crear sala para la bibloteca)|Santiago Múnera Dávila | |

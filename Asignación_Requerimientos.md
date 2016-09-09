@@ -4,16 +4,24 @@
 |R1 |[R1_Crear sala para la biblioteca](R1_Crear sala para la bibloteca)|Santiago Múnera Dávila | |
 
 
-###Multiples
-1. Reservar una sala, libro o video.
+|Id| Caso de Uso| Asignado a|Comentarios|
+|---|-----------|-----------|------------|
+|R2 |[R2_Reservar una sala](R2_Reservar una sala)|David Patiño | |
+|R3 |[R3_Reservar un libro](R3_Reservar un libro)|David Patiño | |
+|R4 |[R4_Reservar un video](R4_Reservar un video)|David Patiño | |
+
+|Id| Caso de Uso| Asignado a|Comentarios|
+|---|-----------|-----------|------------|
+|R5 |[R5_Escribir una entrada en un blog](R5_Escribir una entrada en un blog)|Juan Sebastian Prieto| |
+|R6 |[R6_Editar una entrada de un blog redactada por el](R6_Editar una entrada de un blog redactada por el)|Juan Sebastian 
+|R7 |[R7_Veer blogs de libros](R7_Veer blogs de libros)|Juan Sebastian 
+
 2. Prestar una sala, libro o video.
 
 ### Usuario de la Biblioteca
 1. Registrarse a biblioteca.
 4. Prestar un libro via correo.
-5. Escribir una entrada en un blog.
-6. Editar una entrada de un blog redactada por el.
-7. Leer blogs de libros.
+
 8. Pagar multas de un libro que debe.
 9. pagar el envio del prestamo.
 10. ver reservas y prestamos 

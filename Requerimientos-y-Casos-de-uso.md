@@ -1,4 +1,6 @@
 ## Casos de uso por ACTORES
+##Diagrama de casos de uso para el sistema de bibliotecas:
+
 ###Multiples
 1. Reservar una sala, libro o video.
 2. Prestar una sala, libro o video.

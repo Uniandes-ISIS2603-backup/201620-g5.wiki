@@ -1,0 +1,39 @@
+Biblioteca Santiago Múnera Dávila 
+RESERVA David Patiño
+LIBRO Santiago Rojas Herrera 
+USUARIO
+Videos
+|Id| Caso de Uso| Asignado a|Comentarios|
+|---|-----------|-----------|------------|
+|R1 |[R1_Crear sala para la bibloteca](R1_Crear sala para la bibloteca)|Santiago Múnera Dávila | |
+
+
+###Multiples
+1. Reservar una sala, libro o video.
+2. Prestar una sala, libro o video.
+
+### Usuario de la Biblioteca
+1. Registrarse a biblioteca.
+4. Prestar un libro via correo.
+5. Escribir una entrada en un blog.
+6. Editar una entrada de un blog redactada por el.
+7. Leer blogs de libros.
+8. Pagar multas de un libro que debe.
+9. pagar el envio del prestamo.
+10. ver reservas y prestamos 
+11. cancelar una reserva 
+
+### Bibliotecario.
+1. Ver reservas activas de un libro particular.
+2. Ver los libros, videos y salas que estan en prestamo
+4. ver disponibilidad de libros, salas y videos
+5. Ver disponiblidad de un libro o un video en especifico.
+6. registrar un nuevo usuario
+
+### Administrador de biblioteca
+1. crear y eliminar un blog de un libro
+2. ver todos los usuarios.
+3. editar un blog
+4. ver todas las multas
+5. Registrar un recuso a una biblioteca,o virtual.
+

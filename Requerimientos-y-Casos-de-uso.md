@@ -1,5 +1,7 @@
 ##Diagrama de casos de uso para el sistema de bibliotecas:
 
+![](http://fotos.subefotos.com/9bca596d38b1f17aefd3c5de312c51fdo.jpg)
+
 ## Casos de uso por ACTORES
 ###Multiples
 1. Reservar una sala, libro o video.

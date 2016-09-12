@@ -1,6 +1,6 @@
 
 * [Home](Home)
-* [API Rest](Implementación REST Recurso Individual)
+* [API REST Recurso Individual](API REST Recurso Individual)
 
 ## Ciclo 2
 

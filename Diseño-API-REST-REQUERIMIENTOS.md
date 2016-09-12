@@ -10,22 +10,30 @@ Método  |Path                |Acción                |Parámetros       |Cuerpo
 
 La clase SalaResource tendrá entonces el siguiente método que cumple el requerimiento:
 
-Método  |Descripción                                      
---------|-------------------  
-SalaDTO createSalaDeBiblioteca(int idBiblioteca, SalaDTO sala)|Crea una sala con la información suministrada por parámetro
+Anotación|Método  |Descripción                                      
+---------|--------|-------------------  
+   @POST |SalaDTO createSala(SalaDTO sala, int idBiblioteca)|Crea una sala con la información suministrada por parámetro
+
+**R14: Regresar un libro**
+
+Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
+--------|--------------------|----------------------|-----------------|--------------------|-------------------
+**GET**|/prestamos/:idUsuario/:idRecurso/:fechaEntrega|Obtiene los atributos de una instancia de Prestamo(READ) que tiene identificado idUsuario, idRecurso y fechaEntrega|**@PathParam idUsuario:**Identificador del registro de usuario. **@PathParam idRecurso:**Identificador del registro de recurso(para libro). **@PathParam fechaEntrega:** fecha en formato "dd-MMM-yyyy" Ej: "30-Dic-2000".||Atributos de la instancia de Prestamo. Objeto JSON de Prestamo
+
+La clase PrestamoResource tendrá entonces el siguiente método que cumple el requerimiento R14: 
+
+Anotación|Método  |Descripción                                      
+---------|--------|-------------------  
+   @GET |PrestamoDTO regresarLibro(int idUsuario, String fechaEntrega, int idRecurso)|Retorna el prestamo identificado con idUsuario, idRecurso y fechaEntrega
 
 **R15: Crear una multa para un usuario**
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|--------------------|----------------------|-----------------|--------------------|-------------------
-**POST**|/salas/:idBiblioteca|Crear una nueva instancia de la entidad Sala(CREATE)|@PathParam idBiblioteca:Identificador del registro de biblioteca|Atributos de la instancia de Sala a crear|Instancia de Sala creada, incluyendo su nuevo ID. Objeto JSON de Sala.
+**POST**|/multas/:idUsuario|Crear una nueva instancia de la entidad Multa(CREATE)|@PathParam idUsuario:Identificador del registro de usuario|Atributos de la instancia de Multa a crear|Instancia de Multa creada, incluyendo su nuevo ID. Objeto JSON de Multa.
 
 La clase MultaResource tendrá entonces el siguiente método que cumple el requerimiento R15: 
 
-Método  |Descripción                                      
---------|-------------------  
-List&lt;BibliotecaDTO&gt; getBibliotecas( )|Retorna la lista de bibliotecas
-BibliotecaDTO createBiblioteca( )|Crea una biblioteca con la información suministrada por parámetro
-BibliotecaDTO getBiblioteca(int id)|Retorna la biblioteca identificada con id
-BibliotecaDTO updateBiblioteca(int id,BibliotecaDTO b)|Actualiza la información de la biblioteca identificada con id
-void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
+Anotación|Método  |Descripción                                      
+---------|--------|-------------------  
+   @POST |MultaDTO createMulta(MultaDTO multa, int idUsuario)|Crea una multa con la información suministrada por parámetro

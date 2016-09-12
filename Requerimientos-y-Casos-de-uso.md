@@ -3,36 +3,55 @@
 ![](http://fotos.subefotos.com/9bca596d38b1f17aefd3c5de312c51fdo.jpg)
 
 ## Casos de uso por ACTORES
-###Multiples
-1. Reservar una sala, libro o video.
-2. Prestar una sala, libro o video.
 
 ### Usuario de la Biblioteca
-1. Registrarse a biblioteca.
-4. Prestar un libro via correo.
-5. Escribir una entrada en un blog.
-6. Editar una entrada de un blog redactada por el.
-7. Leer blogs de libros.
-8. Pagar multas de un libro que debe.
-9. pagar el envio del prestamo.
-10. ver reservas y prestamos 
-11. cancelar una reserva 
+2. R2_Reservar una sala.
+3. R3_Reservar un libro.
+4. R4_Reservar un video.
+5. R5_Escribir una entrada en un blog
+6. R6_Editar una entrada de un blog redactada por él.
+7. R7_Ver blogs de libros a los que puede acceder.
+8. R8_Pedir prestada una sala.
+9. R9_Pedir prestado un libro.
+10. R10_Pedir prestado un video.
+11. R11_Ver reservas activas de un recurso en particular.
+12. R12_Ver prestamos activos de un recurso en particular.
+13. R13_Ver disponibilidad de una sala dada una fecha.
+14. R14_Regresar un libro
 
 ### Bibliotecario.
-1. Ver reservas activas de un libro particular.
-2. Ver los libros, videos y salas que estan en prestamo
-4. ver disponibilidad de libros, salas y videos
-5. Ver disponiblidad de un libro o un video en especifico.
-6. registrar un nuevo usuario
+1. R1_Crear sala para biblioteca.
+2. R2_Reservar una sala.
+3. R3_Reservar un libro.
+4. R4_Reservar un video.
+5. R5_Escribir una entrada en un blog
+6. R6_Editar una entrada de un blog redactada por él.
+7. R7_Ver blogs de libros.
+8. R8_Pedir prestada una sala.
+9. R9_Pedir prestado un libro.
+10. R10_Pedir prestado un video.
+11. R11_Ver reservas activas de un recurso en particular.
+12. R12_Ver prestamos activos de un recurso en particular.
+13. R13_Ver disponibilidad de una sala dada una fecha.
+14. R14_Regresar un libro
+15. R15_Crear multa
 
 ### Administrador de biblioteca
-1. crear y eliminar un blog de un libro
-2. ver todos los usuarios.
-3. editar un blog
-4. ver todas las multas
-5. Registrar un recuso a una biblioteca,o virtual.
-
-
+1. R1_Crear sala para biblioteca.
+2. R2_Reservar una sala.
+3. R3_Reservar un libro.
+4. R4_Reservar un video.
+5. R5_Escribir una entrada en un blog
+6. R6_Editar una entrada de un blog redactada por él.
+7. R7_Ver blogs de libros.
+8. R8_Pedir prestada una sala.
+9. R9_Pedir prestado un libro.
+10. R10_Pedir prestado un video.
+11. R11_Ver reservas activas de un recurso en particular.
+12. R12_Ver prestamos activos de un recurso en particular.
+13. R13_Ver disponibilidad de una sala dada una fecha.
+14. R14_Regresar un libro
+15. R15_Crear multa
 
 
 Nombre del escenario  |Crear sala para una biblioteca                      

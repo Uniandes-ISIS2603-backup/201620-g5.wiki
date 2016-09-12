@@ -67,6 +67,21 @@ Resumen|Ingresando el id de la biblioteca y los datos de una sala, el biblioteca
        | El sistema añade a la lista de salas general una nueva sala a la biblioteca con id=7. Esta sala es la tercera de la biblioteca ("id = 3", "nombre = sala 3"), tiene capacidad de 10 personas y está vacía. 
 Camino de excepción  | en el paso 5. si el usuario ingresa id = 2, el sistema regresa una excepción de que el id de la sala ya es existente, pide reingreso de la información. Lo mismo pasa para un idRecurso ya existente.
 
+
+Nombre del escenario  |Regresar un libro                      
+--------|-----------------------|------------------------------
+Actor  |Bibliotecario/Administrador/Usuario
+Resumen|Ingresando el idRecurso(asociado con un libro), el idUsuario que retorna el libro y la fechaEntrega; se actualiza el prestamo del libro a noActivo(es decir que el prestamo ha finalizado). Si la fecha de entrega es después a la fecha final del prestamo, se genera una multa para el Usuario.    
+       |**Curso básico de eventos**     
+       | 1. El bibliotecario/administrador ingresa al sistema indicando sus datos
+       | 2. El sistema despliega cada una de las posibilidades del sistema.
+       | 3. El bibliotecario/administrador/usuario indica que quiere regresar un libro en la lista de prestamos
+       | 4. El sistema solicita ingresar la información del id del recurso del libro, el idUsuario de quien lo retorna y la fecha de entrega de la devolución.
+       | 5. El bibliotecario/administrador/usuario ingresa idUsuario=, idRecurso = 15, id =3, idBiblioteca=7, estaOcupada = false, nombre = "Sala 3", capacidad = 10 
+       | El sistema añade a la lista de salas general una nueva sala a la biblioteca con id=7. Esta sala es la tercera de la biblioteca ("id = 3", "nombre = sala 3"), tiene capacidad de 10 personas y está vacía. 
+Camino de excepción  | en el paso 5. si el usuario ingresa id = 2, el sistema regresa una excepción de que el id de la sala ya es existente, pide reingreso de la información. Lo mismo pasa para un idRecurso ya existente.
+
+
 Nombre del escenario  |Escribir una entrada en un blog                      
 --------|-----------------------|------------------------------
 Actor  |Usuario

@@ -2,7 +2,7 @@
 |Id| Caso de Uso| Asignado a|Comentarios|
 |---|-----------|-----------|------------|
 |R1 |[R1_Crear sala para la biblioteca](R1_Crear sala para la bibloteca)|Santiago Múnera Dávila | |
-|R14 |[R14_Regresar un libro](R14_Regresar un libro)|Santiago Múnera Dávila |Si se entrega tarde e debe crear una multa |
+|R14 |[R14_Regresar un libro](R14_Regresar un libro)|Santiago Múnera Dávila |Si se entrega tarde, debe crear una multa |
 |R15 |[R15_Crear multa](R15_Crear multa)|Santiago Múnera Dávila ||
 
 

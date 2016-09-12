@@ -53,3 +53,31 @@ Resumen|Después de que el usuario devuelve un libro, tiene la posibilidad de es
        | 3. El Usuario escribe sobre su opinión sobre el libro
        | 4. El Usuario guarda su reseña del libro
        | 5. El sistema obtiene la reseña y los datos del usuario, y los guarda como una entrada del blog
+
+Nombre del escenario  |Editar blog redactado                      
+--------|-----------------------|------------------------------
+Actor  |Usuario
+Resumen|Después de haber escrito sobre el libro el usuario desea editar su reseña en el blog      
+       |**Curso básico de eventos**     
+       | 1. El Usuario coloca información sobre el libro del que escribo la reseña para poderlo buscar el blog
+       | 2. El sistema busca, encuentra y despliega las opciones sobre el blog del libro deseado
+       | 3. El Usuario selecciona su reseña
+       | 4. El sistema despliega las pantalla para la edición de la reseña
+       | 5. El Usuario edita su reseña y guarda la reseña
+       | 6. El sistema guarda la nueva edición
+       | 7. El sistema despliega la nueva página
+
+
+Nombre del escenario  |Ver todos los blogs                   
+--------|-----------------------|------------------------------
+Actor  |Usuarios
+Resumen|Cualquier Usuario desea ver cualquier blog  
+       |**Curso básico de eventos**     
+       | 1. Un usuario desea ver un blog cualquier de un libro
+       | 2. El sistema despliega la pagina con todos los libros sobre los cuales se ha escrito
+       | 3. El usuario selecciona el libro que desea
+       | 4. El sistema despliega la página con toda la información del libro y con la opción de ver el blog sobre el libro
+       | 5. El usuario selecciona la opción de ver blog
+       | 6. El sistema despliega la página con todas las entradas escritas en ese blog. 
+
+

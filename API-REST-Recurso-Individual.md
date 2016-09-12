@@ -61,6 +61,8 @@ void deleteBiblioteca(int id)|Borra la biblioteca identificada por id
 
 
 ###**Implementación de los Servicios REST para el recurso “Videos” de la aplicación Biblioteca del grupo de trabajo “G5”**
+VIDEO** Implementado por Carlos Gonzalez-ce.gonzalez13**
+
 
 
 El grupo requiere manejar mediante servicios REST los videos que cada biblioteca posee   

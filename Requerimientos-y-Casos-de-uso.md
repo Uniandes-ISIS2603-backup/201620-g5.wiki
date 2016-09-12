@@ -41,4 +41,12 @@ Actor  |Bibliotecario/Administrador
 Resumen|Ingresando el id de la biblioteca y los datos de una sala, el bibliotecario/administrador agrega una sala a una biblioteca      
        |**Curso básico de eventos**     
        | 
+       |
+
+Nombre del escenario  |Crear sala para una biblioteca                      
+--------|-----------------------|------------------------------
+Actor  |Bibliotecario/Administrador
+Resumen|Ingresando el id de la biblioteca y los datos de una sala, el bibliotecario/administrador agrega una sala a una biblioteca      
+       |**Curso básico de eventos**     
        | 
+       |  

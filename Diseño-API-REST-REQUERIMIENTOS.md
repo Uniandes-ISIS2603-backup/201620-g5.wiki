@@ -6,14 +6,21 @@
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|--------------------|----------------------|-----------------|--------------------|-------------------
-**POST**|/salas/idBiblioteca|Lista de los registros de Biblioteca(READ)|||Colección de registros de Biblioteca
-**GET**|/bibliotecas/:id|Obtiene los atributos de una instancia de Biblioteca(READ) que tiene identificado id|@PathParam id:Identificador del registro||Atributos de la instancia de Biblioteca  
-**POST**|/bibliotecas|Crear una nueva instancia de la entidad Biblioteca(CREATE)||Atributos de la instancia de Biblioteca a crear|Instancia de Biblioteca creada, incluyendo su nuevo ID  
-**PUT**|/bibliotecas/:id|Actualiza una instancia de la entidad Biblioteca(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de Biblioteca|Instancia de Biblioteca actualizada 
-**DELETE**|/bibliotecas/:id|Borra instancia de Biblioteca en el servidor(DELETE)|@PathParam id:Identificador del registro||    
+**POST**|/salas/:idBiblioteca|Crear una nueva instancia de la entidad Sala(CREATE)|@PathParam idBiblioteca:Identificador del registro de biblioteca|Atributos de la instancia de Sala a crear|Instancia de Sala creada, incluyendo su nuevo ID. Objeto JSON de Sala.
 
+La clase SalaResource tendrá entonces el siguiente método que cumple el requerimiento:
 
-La clase BibliotecaResource tendrá entonces los siguientes métodos:
+Método  |Descripción                                      
+--------|-------------------  
+SalaDTO createSalaDeBiblioteca(int idBiblioteca, SalaDTO sala)|Crea una sala con la información suministrada por parámetro
+
+**R15: Crear una multa para un usuario**
+
+Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
+--------|--------------------|----------------------|-----------------|--------------------|-------------------
+**POST**|/salas/:idBiblioteca|Crear una nueva instancia de la entidad Sala(CREATE)|@PathParam idBiblioteca:Identificador del registro de biblioteca|Atributos de la instancia de Sala a crear|Instancia de Sala creada, incluyendo su nuevo ID. Objeto JSON de Sala.
+
+La clase MultaResource tendrá entonces el siguiente método que cumple el requerimiento R15: 
 
 Método  |Descripción                                      
 --------|-------------------  

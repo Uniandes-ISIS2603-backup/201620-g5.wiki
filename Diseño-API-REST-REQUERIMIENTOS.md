@@ -2,6 +2,8 @@
 
 **Implementado por Santiago Múnera Dávila - sf.munera10@uniandes.edu.co**
 
+A continuación se presenta el api respectivo para los requerimientos funcionales R1, R14 y R15:
+
 **R1: Crear una sala para una biblioteca**
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
@@ -12,7 +14,7 @@ La clase SalaResource tendrá entonces el siguiente método que cumple el requer
 
 Anotación|Método  |Descripción                                      
 ---------|--------|-------------------  
-   @POST |SalaDTO createSala(SalaDTO sala, int idBiblioteca)|Crea una sala con la información suministrada por parámetro
+   @POST |SalaDTO createSala(SalaDTO sala, int idBiblioteca)|Crea una sala con la información suministrada por parámetro. A la sala creada se le asocia una biblioteca respectiva que se identifica por su id.
 
 **R14: Regresar un libro**
 
@@ -24,7 +26,7 @@ La clase PrestamoResource tendrá entonces el siguiente método que cumple el re
 
 Anotación|Método  |Descripción                                      
 ---------|--------|-------------------  
-   @GET |PrestamoDTO regresarLibro(int idUsuario, String fechaEntrega, int idRecurso)|Retorna el prestamo identificado con idUsuario, idRecurso y fechaEntrega
+   @GET |PrestamoDTO regresarLibro(int idUsuario, String fechaEntrega, int idRecurso)|Retorna el prestamo identificado con idUsuario, idRecurso y fechaEntrega. El prestamo cambia su atributo de estaActivo a false para terminar el prestamo (así se regresa el libro) y retorna el prestamo finalizado. Adicionalmente, si el parámetro fechaEntrega se compara con el atributo fechaFinal de Prestamo y fechaEntrega es después de fechaFinal, se crea una multa(ver RF15) asociada al idUsuario del que realizó la devolución del libro.
 
 **R15: Crear una multa para un usuario**
 
@@ -36,4 +38,4 @@ La clase MultaResource tendrá entonces el siguiente método que cumple el reque
 
 Anotación|Método  |Descripción                                      
 ---------|--------|-------------------  
-   @POST |MultaDTO createMulta(MultaDTO multa, int idUsuario)|Crea una multa con la información suministrada por parámetro
+   @POST |MultaDTO createMulta(MultaDTO multa, int idUsuario)|Crea una multa con la información suministrada por parámetro. A la multa creada se le asocia un usuario respectivo que se identifica por id.

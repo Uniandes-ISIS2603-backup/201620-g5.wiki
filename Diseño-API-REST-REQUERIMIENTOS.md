@@ -6,7 +6,7 @@
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|--------------------|----------------------|-----------------|--------------------|-------------------
-**GET**|/bibliotecas|Lista de los registros de Biblioteca(READ)|||Colección de registros de Biblioteca
+**POST**|/salas/idBiblioteca|Lista de los registros de Biblioteca(READ)|||Colección de registros de Biblioteca
 **GET**|/bibliotecas/:id|Obtiene los atributos de una instancia de Biblioteca(READ) que tiene identificado id|@PathParam id:Identificador del registro||Atributos de la instancia de Biblioteca  
 **POST**|/bibliotecas|Crear una nueva instancia de la entidad Biblioteca(CREATE)||Atributos de la instancia de Biblioteca a crear|Instancia de Biblioteca creada, incluyendo su nuevo ID  
 **PUT**|/bibliotecas/:id|Actualiza una instancia de la entidad Biblioteca(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de Biblioteca|Instancia de Biblioteca actualizada 

@@ -28,6 +28,6 @@
 |Id| Caso de Uso| Asignado a|Comentarios|
 |---|-----------|-----------|------------|
 |R11| [R11_Ver reservas activas de un libro particular](R11_Ver reservas activas de un libro particular)|Santiago Rojas Herrera |
-|R12| [R11_Ver prestamos activos de un libro particular](R11_Ver prestamos activos de un libro particular)|Santiago Rojas Herrera |
+|R12| [R12_Ver prestamos activos de un libro particular](R11_Ver prestamos activos de un libro particular)|Santiago Rojas Herrera |
 |R13| [R13_Ver disponibilidad sala dada una fecha](R13_Ver disponibilidad sala dada una fecha)|Santiago Rojas Herrera |
 

@@ -26,7 +26,7 @@ La clase PrestamoResource tendrá entonces el siguiente método que cumple el re
 
 Anotación|Método  |Descripción                                      
 ---------|--------|-------------------  
-   @GET |PrestamoDTO regresarLibro(int idUsuario, String fechaEntrega, int idRecurso)|Retorna el prestamo identificado con idUsuario, idRecurso y fechaEntrega. El prestamo cambia su atributo de estaActivo a false para terminar el prestamo (así se regresa el libro) y retorna el prestamo finalizado. Adicionalmente, si el parámetro fechaEntrega se compara con el atributo fechaFinal de Prestamo y fechaEntrega es después de fechaFinal, se crea una multa(ver RF15) asociada al idUsuario del que realizó la devolución del libro.
+   @GET |PrestamoDTO regresarLibro(int idUsuario, String fechaEntrega, int idRecurso)|Retorna el prestamo identificado con idUsuario, idRecurso y se compara con fechaEntrega. El prestamo cambia su atributo de estaActivo a false para terminar el prestamo (así se regresa el libro) y retorna el prestamo finalizado. Adicionalmente, si el parámetro fechaEntrega se compara con el atributo fechaFinal de Prestamo y fechaEntrega es después de fechaFinal, se crea una multa(ver RF15) asociada al idUsuario del que realizó la devolución del libro.
 
 **R15: Crear una multa para un usuario**
 

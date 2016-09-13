@@ -7,7 +7,7 @@ A continuación se presenta el api respectivo para los requerimientos funcionale
 **R1: Crear una sala para una biblioteca**
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
---------|--------------------|----------------------|-----------------|--------------------|-------------------
+--------|-----------------|----------------------|-----------------|--------------------|-------------------
 **POST**|/salas/:idBiblioteca|Crear una nueva instancia de la entidad Sala(CREATE)|@PathParam idBiblioteca:Identificador del registro de biblioteca|Atributos de la instancia de Sala a crear|Instancia de Sala creada, incluyendo su nuevo ID. Objeto JSON de Sala.
 
 La clase SalaResource tendrá entonces el siguiente método que cumple el requerimiento:

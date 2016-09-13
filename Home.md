@@ -7,27 +7,5 @@ Numero  |Nombre                 |Correo              |Rol
 4   |Juan Sebastian Prieto |js.prieto10@uniandes.edu.co  |Líder de diseño
 5   |Santiago Múnera |sf.munera10@uniandes.edu.co |Líder de proceso y calidad
 
-###**DIAGRAMA DE CLASES DE LA APLICACION BIBLIOTECA DEL GRUPO DE TRABAJO "G5"**
-
-
-
-
-
-
-
-
+###Diagrama de clases
 ![](http://fotos.subefotos.com/68a92675bfc53a3ce24838892810d322o.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-

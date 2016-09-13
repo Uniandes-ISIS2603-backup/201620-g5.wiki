@@ -39,3 +39,6 @@ La clase MultaResource tendrá entonces el siguiente método que cumple el reque
 Anotación|Método  |Descripción                                      
 ---------|--------|-------------------  
    @POST |MultaDTO createMulta(MultaDTO multa, int idUsuario)|Crea una multa con la información suministrada por parámetro. A la multa creada se le asocia un usuario respectivo que se identifica por id.
+
+###Requerimientos 11,12 y 13
+**Santiago Rojas Herrera - s.rojas19@uniandes.edu.co**

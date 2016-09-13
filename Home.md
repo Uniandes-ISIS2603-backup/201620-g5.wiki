@@ -1,5 +1,3 @@
-###**Welcome to the g5 wiki!**
-
 ### Integrantes del Grupo
 Numero  |Nombre                 |Correo              |Rol         
 --------|-----------------------|-------------------|--------------

@@ -45,6 +45,6 @@ Anotación|Método  |Descripción
 
 |Requerimiento|Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno|
 |---------|--------|--------------------|----------------------|-----------------|--------------------|-------------------|
-|R11|**GET**|/libros/:idLibro/reservas|Retorna las reservas del libro con tal id (read)|@PathParam idLibro:Identificador del libro||Objetos JSON de todas las reservas del libro.|
-|R12|**GET**|/libros/:idLibro/prestamos|Retorna los prestamos activos del libro con tal id(read)|@PathParam idLibro: Identificador del libro||Objetos JSON de todas los prestamos activos del libro.|
-|R13|**GET**|/bibliotecas/:idBiblioteca/salas|Retorna las salas disponibles con los parametros definidos en el cuerpo(read)|@PathParam idBiblioteca: identificador de la biblioteca en la que se quiere consultar la disponibilidad de las salas|Rango de fechas que se desea consultar|JSON con todos los horarios disponibles para tal rango de fechas.|
+|[R11](R11_Ver reservas activas de un libro particular)|**GET**|/libros/:idLibro/reservas|Retorna las reservas del libro con tal id (read)|@PathParam idLibro:Identificador del libro||Objetos JSON de todas las reservas del libro.|
+|[R12](R11_Ver prestamos activos de un libro particular)|**GET**|/libros/:idLibro/prestamos|Retorna los prestamos activos del libro con tal id(read)|@PathParam idLibro: Identificador del libro||Objetos JSON de todas los prestamos activos del libro.|
+|[R13](R13_Ver disponibilidad sala dada una fecha)|**GET**|/bibliotecas/:idBiblioteca/salas|Retorna las salas disponibles con los parametros definidos en el cuerpo(read)|@PathParam idBiblioteca: identificador de la biblioteca en la que se quiere consultar la disponibilidad de las salas|Rango de fechas que se desea consultar|JSON con todos los horarios disponibles para tal rango de fechas.|

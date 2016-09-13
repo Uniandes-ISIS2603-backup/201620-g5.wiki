@@ -43,7 +43,7 @@ Anotación|Método  |Descripción
 ###Requerimientos 11,12 y 13
 **Santiago Rojas Herrera - s.rojas19@uniandes.edu.co**
 
-|Requerimiento|Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno|
+|Requ.|Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno|
 |---------|--------|--------------------|----------------------|-----------------|--------------------|-------------------|
 |[R11](R11_Ver reservas activas de un libro particular)|**GET**|/libros/:idLibro/reservas|Retorna las reservas del libro con tal id (read)|@PathParam idLibro:Identificador del libro||Objetos JSON de todas las reservas del libro.|
 |[R12](R11_Ver prestamos activos de un libro particular)|**GET**|/libros/:idLibro/prestamos|Retorna los prestamos activos del libro con tal id(read)|@PathParam idLibro: Identificador del libro||Objetos JSON de todas los prestamos activos del libro.|

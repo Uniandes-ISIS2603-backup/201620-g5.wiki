@@ -16,7 +16,7 @@
 |R9 |[R9_Prestar un libro](R9_Prestar un libro)|Carlos González |
 |R10 |[R10_Prestar un video](R10_Prestar un video)|Carlos González |
 |R11| [R11_Ver reservas activas de un libro particular](R11_Ver reservas activas de un libro particular)|Santiago Rojas Herrera |
-|R12| [R12_Ver prestamos activos de un libro particular](R11_Ver prestamos activos de un libro particular)|Santiago Rojas Herrera |
+|R12| [R12_Ver prestamos activos de un libro particular](R12_Ver prestamos activos de un libro particular)|Santiago Rojas Herrera |
 |R13| [R13_Ver disponibilidad sala dada una fecha](R13_Ver disponibilidad sala dada una fecha)|Santiago Rojas Herrera |
 |R14 |[R14_Regresar un libro](R14_Regresar un libro)|Santiago Múnera Dávila |
 |R15 |[R15_Crear multa](R15_Crear multa)|Santiago Múnera Dávila |

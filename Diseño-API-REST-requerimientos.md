@@ -58,7 +58,7 @@ Anotación|Método  |Descripción
 
 
 ###**Implementación de los Servicios REST para el recurso “Blogs” de la aplicación Biblioteca del grupo de trabajo “G5”**
-### LIBRO
+### BLOG
 **Implementado por Juan Sebastian Prieto - js.prieto10@uniandes.edu.co**
 
 

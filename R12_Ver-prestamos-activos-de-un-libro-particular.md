@@ -1,10 +1,11 @@
-|Nombre del escenario  |Ver prestamos activos de un libro particular                      
-|--------|-----------------------|------------------------------|
-|**Actor**  |Bibliotecario|
+|Nombre del escenario  |Ver prestamos activos de un libro particular|                      
+|----------------------|--------------------------------------------|
+|**Precondición**| El libro existe y el usuario tiene permisos para acceder a la información|
+|**Actor**  |Bibliotecario/Usuario biblioteca|
 |**Resumen**|Se muestran los prestamos activos de un libro según su identificador.|   
 ||**Curso básico de eventos**|
-||1. El bibliotecario ingresa al sistema indicando sus datos.|
-||2. Se dirige a la sección de prestamos activos.|
-||3. Ingresa los datos (identificador por ahora) del libro que desea consultar.|
-|| 4. El sistema despliega los prestamos activos del libro solicitado|
-|**Camino de excepción**  | 3. Los datos del libro son invalidos: Se despliega un mensaje de error informando que no se pudo acceder a la información|
+||1. El usuario se dirige a la pestaña de libros.|
+||2. Ahí, selecciona el libro al que le interesa conocer sus prestamos activos.|
+||3. En esta, selecciona la pestaña de prestamos activos.|
+|| 4. El sistema despliega los prestamos activos del libro solicitado.|
+|**Camino de excepción**  | 4. Fallo al recuperar los datos: Se muestra un mensaje de error.|

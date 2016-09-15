@@ -132,13 +132,3 @@ Método  |Path                |Acción                |Parámetros       |Cuerpo
 **POST**|/blogs|Crea una nueva instancia del recurso blogs(CREATE)||Atributos de la instancia de blogs a crear|Instancia de blogs creada
 **PUT**|/blogs/:id|Actualiza una instancia de la entidad blogs(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de blogs|Instancia de blogs actualizada
 
-
-**Métodos clase BlogResource:**
-
-Método     |Descripción                                      
------------|------------------  
-List&lt;blogDTO&gt; getblogs()|Retorna la lista de blogs
-BlogDTO createBlog()|Crea un blog nuevo con la información suministrada por parámetro. Retorna el nuevo blog.
-BlogDTO getBlog(int id)|Retorna el blog identificado con id
-BlogDTO updateBlog(int id, BlogDTO blog)| Cambia los atributos del blog con id
-

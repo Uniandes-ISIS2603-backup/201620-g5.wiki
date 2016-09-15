@@ -54,3 +54,27 @@ Anotación|Método  |Descripción
 |[R11](R11_Ver reservas activas de un libro particular)|LibroResource o ReservaResource (por definir)| @GET | List&lt;ReservaDTO&gt; getReservas()|Devuelve una lista de las reservas activas del libro|
 |[R12](R12_Ver prestamos activos de un libro particular)|LibroResource o PrestamoResource (por definir)|@GET| List&lt;PrestamoDTO&gt; getPrestamos()|Devuelve una lista de los prestamos activos del libro|
 |[R13](R13_Ver disponibilidad sala dada una fecha)|BiblioResource o SalaResource (por definir)|@GET| List&lt;SalaDTO&gt; getSalasDisponibles(Date fecha)|Devuelve las salas disponibles en la fecha especificada.
+
+
+
+###**Implementación de los Servicios REST para el recurso “Blogs” de la aplicación Biblioteca del grupo de trabajo “G5”**
+### LIBRO
+**Implementado por Juan Sebastian Prieto - js.prieto10@uniandes.edu.co**
+
+
+Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
+--------|--------------------|----------------------|-----------------|--------------------|-------------------
+**GET**|libros/:idLibro/blogs|Despliega una lista de los blogs en la base de datos(READ)|||Colección de registros de blogs
+**GET**|libros/:idLibro/blogs/:id|Obtiene los atributos de una instancia de blogs(READ) que tiene identificacion id|@PathParam id:Identificador del registro||Atributos de la instancia del blog
+**POST**|/blogs|Crea una nueva instancia del recurso blogs(CREATE)||Atributos de la instancia de blogs a crear|Instancia de blogs creada
+**PUT**|libros/:idLibro/blogs/:id|Actualiza una instancia de la entidad blogs(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de blogs|Instancia de blogs actualizada
+
+
+**Métodos clase BlogResource:**
+
+Método     |Descripción                                      
+-----------|------------------  
+List&lt;blogDTO&gt; getblogs()|Retorna la lista de blogs
+BlogDTO createBlog()|Crea un blog nuevo con la información suministrada por parámetro. Retorna el nuevo blog.
+BlogDTO getBlog(int id)|Retorna el blog identificado con id
+BlogDTO updateBlog(int id, BlogDTO blog)| Cambia los atributos del blog con id

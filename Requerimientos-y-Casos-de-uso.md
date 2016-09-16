@@ -55,6 +55,8 @@
 
 ##Asignación y documentación de casos de uso
 
+(Para ver la documentación, acceder al enlace de cada requerimiento)
+
 |Id| Caso de Uso| Asignado a|
 |---|-----------|-----------|
 |R1 |[R1_Crear sala para la biblioteca](R1_Crear sala para la bibloteca)|Santiago Múnera Dávila |

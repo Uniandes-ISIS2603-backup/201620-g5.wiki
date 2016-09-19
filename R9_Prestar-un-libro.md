@@ -1,4 +1,4 @@
-Nombre del escenario  |Prestar una sala                      
+Nombre del escenario  |Prestar un libro
 --------|-----------------------|------------------------------
 Actor  |Bibliotecario/Administrador
 Resumen|Ingresando el id de la biblioteca y los datos del préstamo que se quiere hacer, el bibliotecario/administrador asigna un libro a un usuario específico.      

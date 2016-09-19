@@ -9,5 +9,5 @@ Resumen|Ingresando el id de la biblioteca y los datos del préstamo que se quier
        | 4. El bibliotecario/administrador indica que quiere realizar un préstamo
        | 5. El sistema solicita ingresar la información del préstamo a realizar
        | 6. El bibliotecario/administrador selecciona idUsuario, tipoRecurso = "sala", nombreRecurso, medio pago, ingresa costo, la fechaInicial, fechaFinal y si esta activo el prestamo en el momento.
-       | El sistema añade a la lista de prestamos general un nuevo préstamo a la biblioteca con el id correspondiente. El usuario ahora tiene asignado un prestamo de una sala. Se rebaja en uno la cantidad de ese recuros en la biblioteca. 
+       | El sistema añade a la lista de prestamos general un nuevo préstamo a la biblioteca con el id correspondiente. El usuario ahora tiene asignado un prestamo de una sala. Se rebaja en uno la cantidad de salas en la biblioteca. 
 Camino de excepción  | En el paso 6, si se selecciona un costo negativo, se genera una excepción. Las excepciones de que se seleccione un usuario o sala inexistente no son posibles, porque se le muestra al bibliotecario una lista únicamente con esos usuarios y salas que ya existen. Las posibles excepciones con la selección de fechas ya son manejadas.

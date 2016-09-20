@@ -8,7 +8,7 @@ A continuación se presenta el api respectivo para los requerimientos funcionale
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|-----------------|----------------------|-----------------|--------------------|-------------------
-**POST**|/salas/:idBiblioteca|Crear una nueva instancia de la entidad Sala(CREATE)|@PathParam idBiblioteca:Identificador del registro de biblioteca|Atributos de la instancia de Sala a crear|Instancia de Sala creada, incluyendo su nuevo ID. Objeto JSON de Sala.
+**POST**|bibliotecas/salas|Crear una nueva instancia de la entidad Sala(CREATE)|@PathParam idBiblioteca:Identificador del registro de biblioteca|Atributos de la instancia de Sala a crear|Instancia de Sala creada, incluyendo su nuevo ID. Objeto JSON de Sala.
 
 La clase SalaResource tendrá entonces el siguiente método que cumple el requerimiento:
 
@@ -20,19 +20,19 @@ Anotación|Método  |Descripción
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|--------------------|----------------------|-----------------|--------------------|-------------------
-**GET**|/prestamos/:idUsuario/:idRecurso/:fechaEntrega|Obtiene los atributos de una instancia de Prestamo(READ) que tiene identificado idUsuario, idRecurso y fechaEntrega|**@PathParam idUsuario:**Identificador del registro de usuario. **@PathParam idRecurso:**Identificador del registro de recurso(para libro). **@PathParam fechaEntrega:** fecha en formato "dd-MMM-yyyy" Ej: "30-Dic-2000".||Atributos de la instancia de Prestamo. Objeto JSON de Prestamo
+**PUT**|/prestamos/:id/usuarios/:idUsuario/fecha|Actualiza una instancia de la entidad City (UPDATE) que tiene identificado idUsuario, idPrestamo y fecha|**@PathParam idUsuario:**Identificador del registro de usuario. **@PathParam id:**Identificador del registro de prestamo. **@PathParam fechaEntrega:** fecha en formato "dd-MMM-yyyy" Ej: "30-Dic-2000".|Objeto JSON de Prestamo|Atributos de la instancia de Prestamo. Objeto JSON de Prestamo
 
 La clase PrestamoResource tendrá entonces el siguiente método que cumple el requerimiento R14: 
 
 Anotación|Método  |Descripción                                      
 ---------|--------|-------------------  
-   @GET |PrestamoDTO regresarLibro(int idUsuario, String fechaEntrega, int idRecurso)|Retorna el prestamo identificado con idUsuario, idRecurso y se compara con fechaEntrega. El prestamo cambia su atributo de estaActivo a false para terminar el prestamo (así se regresa el libro) y retorna el prestamo finalizado. Adicionalmente, si el parámetro fechaEntrega se compara con el atributo fechaFinal de Prestamo y fechaEntrega es después de fechaFinal, se crea una multa(ver RF15) asociada al idUsuario del que realizó la devolución del libro.
+   @PUT |PrestamoDTO regresarLibro(long id, PrestamoDTO m, long idUsuario)|Actualiza la información de prestamo identificado con idUsuario, id y se compara con fechaEntrega. El prestamo cambia su atributo de estaActivo a false para terminar el prestamo (así se regresa el libro) y retorna el prestamo finalizado. Adicionalmente, si el parámetro fechaEntrega se compara con el atributo fechaFinal de Prestamo y fechaEntrega es después de fechaFinal, se crea una multa(ver RF15) asociada al idUsuario del que realizó la devolución del libro.
 
 **R15: Crear una multa para un usuario**
 
 Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno
 --------|--------------------|----------------------|-----------------|--------------------|-------------------
-**POST**|/multas/:idUsuario|Crear una nueva instancia de la entidad Multa(CREATE)|@PathParam idUsuario:Identificador del registro de usuario|Atributos de la instancia de Multa a crear|Instancia de Multa creada, incluyendo su nuevo ID. Objeto JSON de Multa.
+**POST**|/usuarios/multas|Crear una nueva instancia de la entidad Multa(CREATE)|@PathParam idUsuario:Identificador del registro de usuario|Atributos de la instancia de Multa a crear|Instancia de Multa creada, incluyendo su nuevo ID. Objeto JSON de Multa.
 
 La clase MultaResource tendrá entonces el siguiente método que cumple el requerimiento R15: 
 

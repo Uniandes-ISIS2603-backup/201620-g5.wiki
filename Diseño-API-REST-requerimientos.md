@@ -100,8 +100,12 @@ La clase prestamoResource va a tener un solo método que crea el préstamo, y de
 |[R8](R8_Prestar una sala en particular)| @POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando la sala al usuario. Devuelve el préstamo nuevo|
 |[R9](R9_Prestar un libro en particular)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el libro al usuario. Devuelve el préstamo nuevo|
 |[R10](R10_Prestar un video en particular)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el video al usuario. Devuelve el préstamo nuevo.
+
+
 ## Requirimientos 2, 3 y 4 
-** David Patiño -d.patino12@gmail.com-
+** David Patiño -d.patino12@uniandes.edu.co-
+
+
 |Requ.|Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno|
 |---------|--------|--------------------|----------------------|-----------------|--------------------|-------------------|
 |[R2](R2_Reservar una sala)|**POST**|/bibliotecas/:idBiblioteca/reservas|Crea una nueva reserva de una sala (create)|@PathParam " " * ||Objetos JSON del préstamo de sala creado.|

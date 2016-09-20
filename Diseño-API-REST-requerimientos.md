@@ -92,6 +92,7 @@ BlogDTO updateBlog(int id, BlogDTO blog)| Cambia los atributos del blog con id
 
 *Se deja vacío para manejar la ruta /bibliotecas/ al principio del path (no poner body ayuda a la flexibilidad si se quiere customizar mucho los paths, se necesita que el path empiece por biblioteca y por usuarios por lo que no se pone body).
 
+**Métodos clase prestamoResource:**
 La clase prestamoResource va a tener un solo método que crea el préstamo, y dependiendo del tipo de recurso que sea el préstamo se llama a la clase correspondiente.
 
 |Requ.|Anotación|Método  |Descripción        |                              

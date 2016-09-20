@@ -86,11 +86,11 @@ BlogDTO updateBlog(int id, BlogDTO blog)| Cambia los atributos del blog con id
 
 |Requ.|Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno|
 |---------|--------|--------------------|----------------------|-----------------|--------------------|-------------------|
-|[R8](R8_Prestar una sala)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de una sala (create)|@PathParam "" * ||Objetos JSON del préstamo de sala creado.|
-|[R9](R9_Prestar un libro)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de un libro(create)|@PathParam "" * ||Objetos JSON del préstamo de libro creado.|
-|[R10](R10_Prestar un video)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de una video(create)|@PathParam "" * ||Objetos JSON del préstamo de video creado.|
+|[R8](R8_Prestar una sala)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de una sala (create)|@PathParam " " * ||Objetos JSON del préstamo de sala creado.|
+|[R9](R9_Prestar un libro)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de un libro(create)|@PathParam " " * ||Objetos JSON del préstamo de libro creado.|
+|[R10](R10_Prestar un video)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de una video(create)|@PathParam " " * ||Objetos JSON del préstamo de video creado.|
 
-*(Se deja vacío para manejar la ruta /bibliotecas/ al principio del path (no poner body ayuda a la flexibilidad si se quiere customizar mucho los paths)
+*Se deja vacío para manejar la ruta /bibliotecas/ al principio del path (no poner body ayuda a la flexibilidad si se quiere customizar mucho los paths, se necesita que el path empiece por biblioteca y por usuarios por lo que no se pone body).
 
 |Requ.|Clase|Anotación|Método  |Descripción        |                              
 |-----|-----|---------|--------|-------------------| 

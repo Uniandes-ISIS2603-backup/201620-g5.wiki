@@ -1,9 +1,10 @@
 |Nombre del escenario  |Ver disponibilidad sala dada una fecha|                   
-|--------|-----------------------|------------------------------|
-|**Actor**  |Bibliotecario/ Usuario biblioteca|
+|----------------------|--------------------------------------|
+|**Precondición**| El bibliotecario tiene permiso para acceder al sistema, y la sala existe.|
+|**Actor**  |Bibliotecario|
 |**Resumen**|Se muestra la disponibilidad de una sala dado un rango de fechas.|   
 ||**Curso básico de eventos**|
-||1. El bibliotecario/usuario ingresa al sistema indicando sus datos.|
+||1. El bibliotecario ingresa al sistema indicando sus datos.|
 ||2. Se dirige a la sección de disponibilidad salas.|
 ||3. Ingresa los datos (biblioteca, número sala -debería ser opcional-, fecha) que cumplan sus necesidades.|
 || 4. El sistema despliega los datos pertinentes a la disponibilidad según los parámetros indicados.|

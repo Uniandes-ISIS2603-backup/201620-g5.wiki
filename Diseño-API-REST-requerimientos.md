@@ -94,7 +94,7 @@ BlogDTO updateBlog(int id, BlogDTO blog)| Cambia los atributos del blog con id
 
 |Requ.|Clase|Anotación|Método  |Descripción        |                              
 |-----|-----|---------|--------|-------------------| 
-|[R8](R8_Prestar una sala en particular)|PrestamoResource(por definir)| @POST| List&lt;PrestamoDTO&gt; createPrestamoBiblioteca()|Devuelve una lista de las reservas activas del libro|
-|[R9](R9_Prestar un libro en particular)|PrestamoResource (por definir)|@POST| List&lt;PrestamoDTO&gt; getPrestamos()|Devuelve una lista de los prestamos activos del libro|
-|[R10](R10_Prestar un video en particular)|PrestamoResource (por definir)|@POST| List&lt;SalaDTO&gt; getSalasDisponibles(Date fecha)|Devuelve las salas disponibles en la fecha especificada.
+|[R8](R8_Prestar una sala en particular)|PrestamoResource(por definir)| @POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando la sala al usuario. Devuelve el préstamo nuevo|
+|[R9](R9_Prestar un libro en particular)|PrestamoResource (por definir)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el libro al usuario. Devuelve el préstamo nuevo|
+|[R10](R10_Prestar un video en particular)|PrestamoResource (por definir)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el video al usuario. Devuelve el préstamo nuevo.
 

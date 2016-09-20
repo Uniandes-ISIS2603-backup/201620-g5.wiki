@@ -51,9 +51,9 @@ Anotación|Método  |Descripción
 
 |Requ.|Clase|Anotación|Método  |Descripción        |                              
 |-----|-----|---------|--------|-------------------| 
-|[R11](R11_Ver reservas activas de un libro particular)|ReservaResource (por definir)| @GET | List&lt;ReservaDTO&gt; getReservas()|Devuelve una lista de las reservas activas del libro|
-|[R12](R12_Ver prestamos activos de un libro particular)|PrestamoResource (por definir)|@GET| List&lt;PrestamoDTO&gt; getPrestamos()|Devuelve una lista de los prestamos activos del libro|
-|[R13](R13_Ver disponibilidad sala dada una fecha)|BiblioResource o SalaResource (por definir)|@GET| List&lt;SalaDTO&gt; getSalasDisponibles(Date fecha)|Devuelve las salas disponibles en la fecha especificada.
+|[R11](R11_Ver reservas activas de un libro particular)|ReservaResource| @GET | List&lt;ReservaDTO&gt; getReservas()|Devuelve una lista de las reservas activas del libro|
+|[R12](R12_Ver prestamos activos de un libro particular)|PrestamoResource|@GET| List&lt;PrestamoDTO&gt; getPrestamos()|Devuelve una lista de los prestamos activos del libro|
+|[R13](R13_Ver disponibilidad sala dada una fecha)|SalaResource|@GET| List&lt;SalaDTO&gt; getSalasDisponibles(Date fecha)|Devuelve las salas disponibles en la fecha especificada.
 
 
 

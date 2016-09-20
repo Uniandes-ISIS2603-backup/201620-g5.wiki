@@ -2,6 +2,27 @@
 
 ![](http://fotos.subefotos.com/9bca596d38b1f17aefd3c5de312c51fdo.jpg)
 
+##Asignación y documentación de casos de uso
+
+(Para ver la documentación, acceder al enlace de cada requerimiento)
+
+|Id| Caso de Uso| Asignado a|
+|---|-----------|-----------|
+|R1 |[R1_Crear sala para la biblioteca](R1_Crear sala para la bibloteca)|Santiago Múnera Dávila |
+|R2 |[R2_Reservar una sala](R2_Reservar una sala)|David Patiño |
+|R3 |[R3_Reservar un libro](R3_Reservar un libro)|David Patiño |
+|R4 |[R4_Reservar un video](R4_Reservar un video)|David Patiño |
+|R5 |[R5_Escribir una entrada en un blog](R5_Escribir una entrada en un blog)|Juan Sebastian Prieto|
+|R6 |[R6_Editar una entrada de un blog redactada por el](R6_Editar una entrada de un blog redactada por el)|Juan Sebastian Prieto 
+|R7 |[R7_Veer blogs de libros](R7_Veer blogs de libros)|Juan Sebastian Prieto
+|R8 |[R8_Prestar una sala](R8_Prestar una sala)|Carlos González|
+|R9 |[R9_Prestar un libro](R9_Prestar un libro)|Carlos González |
+|R10 |[R10_Prestar un video](R10_Prestar un video)|Carlos González |
+|R11| [R11_Ver reservas activas de un libro particular](R11_Ver reservas activas de un libro particular)|Santiago Rojas Herrera |
+|R12| [R12_Ver prestamos activos de un libro particular](R12_Ver prestamos activos de un libro particular)|Santiago Rojas Herrera |
+|R13| [R13_Ver disponibilidad sala dada una fecha](R13_Ver disponibilidad sala dada una fecha)|Santiago Rojas Herrera |
+|R14 |[R14_Regresar un libro](R14_Regresar un libro)|Santiago Múnera Dávila |
+|R15 |[R15_Crear multa](R15_Crear multa)|Santiago Múnera Dávila |
 ## Casos de uso por ACTORES
 
 ### Usuario de la Biblioteca
@@ -52,25 +73,3 @@
 13. R13_Ver disponibilidad de una sala dada una fecha.
 14. R14_Regresar un libro
 15. R15_Crear multa
-
-##Asignación y documentación de casos de uso
-
-(Para ver la documentación, acceder al enlace de cada requerimiento)
-
-|Id| Caso de Uso| Asignado a|
-|---|-----------|-----------|
-|R1 |[R1_Crear sala para la biblioteca](R1_Crear sala para la bibloteca)|Santiago Múnera Dávila |
-|R2 |[R2_Reservar una sala](R2_Reservar una sala)|David Patiño |
-|R3 |[R3_Reservar un libro](R3_Reservar un libro)|David Patiño |
-|R4 |[R4_Reservar un video](R4_Reservar un video)|David Patiño |
-|R5 |[R5_Escribir una entrada en un blog](R5_Escribir una entrada en un blog)|Juan Sebastian Prieto|
-|R6 |[R6_Editar una entrada de un blog redactada por el](R6_Editar una entrada de un blog redactada por el)|Juan Sebastian Prieto 
-|R7 |[R7_Veer blogs de libros](R7_Veer blogs de libros)|Juan Sebastian Prieto
-|R8 |[R8_Prestar una sala](R8_Prestar una sala)|Carlos González|
-|R9 |[R9_Prestar un libro](R9_Prestar un libro)|Carlos González |
-|R10 |[R10_Prestar un video](R10_Prestar un video)|Carlos González |
-|R11| [R11_Ver reservas activas de un libro particular](R11_Ver reservas activas de un libro particular)|Santiago Rojas Herrera |
-|R12| [R12_Ver prestamos activos de un libro particular](R12_Ver prestamos activos de un libro particular)|Santiago Rojas Herrera |
-|R13| [R13_Ver disponibilidad sala dada una fecha](R13_Ver disponibilidad sala dada una fecha)|Santiago Rojas Herrera |
-|R14 |[R14_Regresar un libro](R14_Regresar un libro)|Santiago Múnera Dávila |
-|R15 |[R15_Crear multa](R15_Crear multa)|Santiago Múnera Dávila |

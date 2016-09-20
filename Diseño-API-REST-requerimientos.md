@@ -92,9 +92,12 @@ BlogDTO updateBlog(int id, BlogDTO blog)| Cambia los atributos del blog con id
 
 *Se deja vacío para manejar la ruta /bibliotecas/ al principio del path (no poner body ayuda a la flexibilidad si se quiere customizar mucho los paths, se necesita que el path empiece por biblioteca y por usuarios por lo que no se pone body).
 
-|Requ.|Clase|Anotación|Método  |Descripción        |                              
-|-----|-----|---------|--------|-------------------| 
-|[R8](R8_Prestar una sala en particular)|PrestamoResource(por definir)| @POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando la sala al usuario. Devuelve el préstamo nuevo|
-|[R9](R9_Prestar un libro en particular)|PrestamoResource (por definir)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el libro al usuario. Devuelve el préstamo nuevo|
-|[R10](R10_Prestar un video en particular)|PrestamoResource (por definir)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el video al usuario. Devuelve el préstamo nuevo.
+La clase prestamoResource va a tener un solo método que crea el préstamo, y dependiendo del tipo de recurso que sea el préstamo se llama a la clase correspondiente.
+
+|Requ.|Anotación|Método  |Descripción        |                              
+|-----|---------|--------|-------------------| 
+|[R8](R8_Prestar una sala en particular)| @POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando la sala al usuario. Devuelve el préstamo nuevo|
+|[R9](R9_Prestar un libro en particular)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el libro al usuario. Devuelve el préstamo nuevo|
+|[R10](R10_Prestar un video en particular)|@POST| PrestamoDTO createPrestamoBiblioteca(Long idBiblioteca)|Crea el prestamo nuevo, asociando el video al usuario. Devuelve el préstamo nuevo.
+
 

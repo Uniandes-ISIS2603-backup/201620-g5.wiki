@@ -86,14 +86,15 @@ BlogDTO updateBlog(int id, BlogDTO blog)| Cambia los atributos del blog con id
 
 |Requ.|Método  |Path                |Acción                |Parámetros       |Cuerpo              |Retorno|
 |---------|--------|--------------------|----------------------|-----------------|--------------------|-------------------|
-|[R8](R8_Prestar una sala)|**POST**|/libros/:idLibro/reservas|Retorna las reservas del libro con tal id (read)|@PathParam idLibro:Identificador del libro||Objetos JSON de todas las reservas del libro.|
-|[R9](R9_Prestar un libro)|**POST**|/libros/:idLibro/prestamos|Retorna los prestamos activos del libro con tal id(read)|@PathParam idLibro: Identificador del libro||Objetos JSON de todas los prestamos activos del libro.|
-|[R10](R10_Prestar un video)|**POST**|/bibliotecas/:idBiblioteca/salas|Retorna las salas disponibles con los parametros definidos en el cuerpo(read)|@PathParam idBiblioteca: identificador de la biblioteca en la que se quiere consultar la disponibilidad de las salas|Fecha que se desea consultar|JSON con todas las salasdisponibles para tal fecha.|
+|[R8](R8_Prestar una sala)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de una sala (create)|@PathParam "" * ||Objetos JSON del préstamo de sala creado.|
+|[R9](R9_Prestar un libro)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de un libro(create)|@PathParam "" * ||Objetos JSON del préstamo de libro creado.|
+|[R10](R10_Prestar un video)|**POST**|/bibliotecas/:idBiblioteca/prestamos/idPrestamo|Crea un nuevo préstamo de una video(create)|@PathParam "" * ||Objetos JSON del préstamo de video creado.|
+
+*(Se deja vacío para manejar la ruta /bibliotecas/ al principio del path (no poner body ayuda a la flexibilidad si se quiere customizar mucho los paths)
 
 |Requ.|Clase|Anotación|Método  |Descripción        |                              
 |-----|-----|---------|--------|-------------------| 
-|[R8](R11_Ver reservas activas de un libro particular)|ReservaResource (por definir)| @GET | List&lt;ReservaDTO&gt; getReservas()|Devuelve una lista de las reservas activas del libro|
-|[R9](R12_Ver prestamos activos de un libro particular)|PrestamoResource (por definir)|@GET| List&lt;PrestamoDTO&gt; getPrestamos()|Devuelve una lista de los prestamos activos del libro|
-|[R10](R13_Ver disponibilidad sala dada una fecha)|BiblioResource o SalaResource (por definir)|@GET| List&lt;SalaDTO&gt; getSalasDisponibles(Date fecha)|Devuelve las salas disponibles en la fecha especificada.
-
+|[R8](R8_Ver reservas activas de un libro particular)|ReservaResource (por definir)| @GET | List&lt;ReservaDTO&gt; getReservas()|Devuelve una lista de las reservas activas del libro|
+|[R9](R9_Ver prestamos activos de un libro particular)|PrestamoResource (por definir)|@GET| List&lt;PrestamoDTO&gt; getPrestamos()|Devuelve una lista de los prestamos activos del libro|
+|[R10](R10_Ver disponibilidad sala dada una fecha)|BiblioResource o SalaResource (por definir)|@GET| List&lt;SalaDTO&gt; getSalasDisponibles(Date fecha)|Devuelve las salas disponibles en la fecha especificada.
 

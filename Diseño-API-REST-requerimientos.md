@@ -47,13 +47,13 @@ Anotación|Método  |Descripción
 |---------|--------|--------------------|----------------------|-----------------|--------------------|-------------------|
 |[R11](R11_Ver reservas activas de un libro particular)|**GET**|/libros/:idLibro/reservas|Retorna las reservas del libro con tal id (read)|@PathParam idLibro:Identificador del libro||Objetos JSON de todas las reservas del libro.|
 |[R12](R12_Ver prestamos activos de un libro particular)|**GET**|/libros/:idLibro/prestamos|Retorna los prestamos activos del libro con tal id(read)|@PathParam idLibro: Identificador del libro||Objetos JSON de todas los prestamos activos del libro.|
-|[R13](R13_Ver disponibilidad sala dada una fecha)|**GET**|/bibliotecas/:idBiblioteca/salas/:idSala|Retorna las salas disponibles con los parametros definidos en el cuerpo(read)|@PathParam idBiblioteca: identificador de la biblioteca en la que se quiere consultar la disponibilidad de las salas @PathParam idSala: id de la sala que se desea consultar|Fecha que se desea consultar|JSON con la sala si esta disponible, vacio de lo contrario.|
+|[R13](R13_Ver disponibilidad sala dada una fecha)|**GET**|salas/:idSala/:fecha|Retorna las salas disponibles con los parametros definidos en el cuerpo(read)| @PathParam idSala: id de la sala que se desea consultar @PathParam fecha: fecha en milisegundos||JSON con la sala si esta disponible, vacio de lo contrario.|
 
 |Requ.|Clase|Anotación|Método  |Descripción        |                              
 |-----|-----|---------|--------|-------------------| 
-|[R11](R11_Ver reservas activas de un libro particular)|ReservaResource| @GET | List&lt;ReservaDTO&gt; getReservas()|Devuelve una lista de las reservas activas del libro|
-|[R12](R12_Ver prestamos activos de un libro particular)|PrestamoResource|@GET| List&lt;PrestamoDTO&gt; getPrestamos()|Devuelve una lista de los prestamos activos del libro|
-|[R13](R13_Ver disponibilidad sala dada una fecha)|SalaResource|@GET| SalaDTO getDisponibilidadSala(Long fecha)|Devuelve la sala si esta disponible en la fecha dada por parametro
+|[R11](R11_Ver reservas activas de un libro particular)|ReservaResource| @GET | List&lt;ReservaDTO&gt; getReservasLibro(Long id)|Devuelve una lista de las reservas activas del libro|
+|[R12](R12_Ver prestamos activos de un libro particular)|PrestamoResource|@GET| List&lt;PrestamoDTO&gt; getPrestamosLibro(Long id)|Devuelve una lista de los prestamos activos del libro|
+|[R13](R13_Ver disponibilidad sala dada una fecha)|SalaResource|@GET| SalaDTO getDisponibilidadSala(Long id, Long fecha)|Devuelve la sala si esta disponible en la fecha dada por parametro
 
 
 

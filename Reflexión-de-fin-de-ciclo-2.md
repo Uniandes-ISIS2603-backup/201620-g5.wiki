@@ -1,3 +1,3 @@
 Retrospectiva de estrella de mar.
 
-![](http://i.imgur.com/bOTj8Nb.png)
+![](http://imgur.com/a/ZtoHr)

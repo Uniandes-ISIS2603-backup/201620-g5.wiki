@@ -66,7 +66,7 @@ Método  |Path                |Acción                |Parámetros       |Cuerpo
 --------|--------------------|----------------------|-----------------|--------------------|-------------------
 **GET**|libros/:idLibro/blogs|Despliega una lista de los blogs en la base de datos(READ)|||Colección de registros de blogs
 **GET**|libros/:idLibro/blogs/:id|Obtiene los atributos de una instancia de blogs(READ) que tiene identificacion id|@PathParam id:Identificador del registro||Atributos de la instancia del blog
-**POST**|/blogs|Crea una nueva instancia del recurso blogs(CREATE)||Atributos de la instancia de blogs a crear|Instancia de blogs creada
+**POST**|libros/:idLibro/blogs|Crea una nueva instancia del recurso blogs(CREATE)||Atributos de la instancia de blogs a crear|Instancia de blogs creada
 **PUT**|libros/:idLibro/blogs/:id|Actualiza una instancia de la entidad blogs(UPDATE)|@PathParam id:Identificador del registro|Objeto Json de blogs|Instancia de blogs actualizada
 
 

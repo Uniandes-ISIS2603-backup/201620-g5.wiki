@@ -1,3 +1,7 @@
+##Vídeo de ejecución de requerimientos funcionales
+
+[Link en YouTube](https://www.youtube.com/watch?v=L43qC1g1moY)
+
 ##Diagrama de casos de uso para el sistema de bibliotecas:
 
 ![](http://fotos.subefotos.com/9bca596d38b1f17aefd3c5de312c51fdo.jpg)

@@ -8,7 +8,8 @@ Numero  |Nombre                 |Correo              |Rol
 5   |Santiago Múnera |sf.munera10@uniandes.edu.co |Líder de proceso y calidad
 
 
-###Diagrama de clases
- ![](http://fotos.subefotos.com/4ccf60ee1a0f5853aed534dd5306fb0eo.jpg)		 ![]
- 		 
-![](http://imgur.com/wR1gGMo)		
+ ###Diagrama de clases
+ ![](http://fotos.subefotos.com/4ccf60ee1a0f5853aed534dd5306fb0eo.jpg)
+ 
+-![](http://imgur.com/wR1gGMo)
++![](http://i.imgur.com/wR1gGMo.png)	

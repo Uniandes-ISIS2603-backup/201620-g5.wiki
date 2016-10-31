@@ -9,8 +9,5 @@ Numero  |Nombre                 |Correo              |Rol
 
 
  **Diagramas de clases**
-
+ ![](http://i.imgur.com/wR1gGMo.png)
  ![](http://fotos.subefotos.com/4ccf60ee1a0f5853aed534dd5306fb0eo.jpg)
- 
-
- ![](http://i.imgur.com/wR1gGMo.png)	

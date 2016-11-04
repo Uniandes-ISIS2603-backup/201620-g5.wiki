@@ -12,3 +12,8 @@ Biblioteca y Sala|Santiago Múnera
 Carlos González.
 
 ![PrestamoDTO-PrestamoEntity](https://s11.postimg.org/d0mg2w0kz/g5_diag_3.jpg)
+
+### Relación DTO-Entities de Reservas.
+Carlos González. 
+
+![ReservaDTO-ReservaEntity](http://imgur.com/a/gT2yl)

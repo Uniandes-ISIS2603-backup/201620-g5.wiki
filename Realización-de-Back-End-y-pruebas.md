@@ -10,4 +10,5 @@ Biblioteca y Sala|Santiago Múnera
 
 ### Relación DTO-Entities de Prestamos.
 Carlos González.
-https://s11.postimg.org/d0mg2w0kz/g5_diag_3.jpg
+
+[PrestamoDTO-PrestamoEntity](https://s11.postimg.org/d0mg2w0kz/g5_diag_3.jpg)

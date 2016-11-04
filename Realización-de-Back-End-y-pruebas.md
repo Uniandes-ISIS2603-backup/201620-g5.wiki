@@ -17,3 +17,14 @@ Carlos González.
 Carlos González. 
 
 ![ReservaDTO-ReservaEntity](https://s13.postimg.org/u42baq6d3/Class_Diagram.png)
+
+### Relación DTO-Entities de Videos.
+Santiago Rojas.
+
+![VideoDTO-VideoEntity](http://imgur.com/MLMBuzi.png)
+
+### Relación DTO-Entities de Libros.
+Santiago Rojas.
+
+![VideoDTO-VideoEntity](http://imgur.com/Fsi9MiF.png)
+

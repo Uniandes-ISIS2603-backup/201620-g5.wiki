@@ -16,4 +16,4 @@ Carlos González.
 ### Relación DTO-Entities de Reservas.
 Carlos González. 
 
-![ReservaDTO-ReservaEntity](http://imgur.com/a/gT2yl)
+![ReservaDTO-ReservaEntity](https://s13.postimg.org/u42baq6d3/Class_Diagram.png)

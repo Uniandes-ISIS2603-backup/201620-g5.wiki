@@ -14,4 +14,4 @@
 ## Ciclo 3
 
 * [Realización de Back-End y pruebas](Realización de Back-End y pruebas)
-* [Tests Rest](Tests Rest)
+* [Pruebas de Postman](Tests Rest)

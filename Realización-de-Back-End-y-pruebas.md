@@ -28,3 +28,8 @@ Santiago Rojas.
 
 ![VideoDTO-VideoEntity](http://imgur.com/Fsi9MiF.png)
 
+### Relación DTO-Entities de Bibliotecas.
+Santiago Múnera.
+
+![BiblioDTO-BibliotecaEntity](https://fotos.subefotos.com/d1a2f0aa4fca02002c0060d73df146aeo.jpg)
+

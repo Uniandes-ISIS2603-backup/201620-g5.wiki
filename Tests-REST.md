@@ -3,6 +3,11 @@ Santiago Múnera
 
 [Bibliotecas](https://www.getpostman.com/collections/1a94355b394b710c9a2d)
 
+##Salas
+Santiago Múnera
+
+[Salas](https://www.getpostman.com/collections/4610fc51d523443fab19)
+
 ##Libros y Videos
 Santiago Rojas
 

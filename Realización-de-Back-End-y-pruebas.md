@@ -33,3 +33,7 @@ Santiago Múnera.
 
 ![BiblioDTO-BibliotecaEntity](https://fotos.subefotos.com/d1a2f0aa4fca02002c0060d73df146aeo.jpg)
 
+### Relación DTO-Entities de Salas.
+Santiago Múnera.
+
+![SalaDTO-SalaEntity](http://fotos.subefotos.com/c57b58092f5bedef3e642ad1e92482c5o.jpg)

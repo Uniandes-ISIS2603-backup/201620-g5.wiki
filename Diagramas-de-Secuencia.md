@@ -18,3 +18,6 @@
 ##Crear un Blog
 [![sequence-diagram (9).jpg](https://s13.postimg.org/lsrp0qe5j/create_Blog.png)]
 (https://postimg.org/image/8buqhv3tv/)
+
+## crear una reserva
+[![d.png](https://s15.postimg.org/sfq12xax7/image.png)](https://postimg.org/image/6gjmfpu2v/)

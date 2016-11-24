@@ -16,4 +16,5 @@
 [![sequence-diagram (8).jpg](https://s17.postimg.org/w4sqf6yr3/sequence_diagram_8.jpg)](https://postimg.org/image/7oakkpy0b/)
 
 ##Crear un Blog
-[![sequence-diagram (9).jpg](https://postimg.org/image/8buqhv3tv/)
+[![sequence-diagram (9).jpg](https://s13.postimg.org/lsrp0qe5j/create_Blog.png)]
+(https://postimg.org/image/8buqhv3tv/)

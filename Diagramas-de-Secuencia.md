@@ -8,3 +8,6 @@
 ## Actualizar un préstamo
 [![sequence-diagram (5).jpg](https://s15.postimg.org/6umf600mj/sequence_diagram_5.jpg)](https://postimg.org/image/iwht059uv/)
 
+## Encontrar un préstamo
+[![sequence-diagram (6).jpg](https://s15.postimg.org/bx8zk4mij/sequence_diagram_6.jpg)](https://postimg.org/image/9fx8cv2lz/)
+

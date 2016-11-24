@@ -1,5 +1,5 @@
 # Prestamos
-* Autor: Carlos González.  
+##### Autor: Carlos González.  
 
 ### Crear un prestamo
 

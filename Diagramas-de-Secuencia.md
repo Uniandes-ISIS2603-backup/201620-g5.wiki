@@ -11,3 +11,6 @@
 ## Encontrar un préstamo
 [![sequence-diagram (7).jpg](https://s22.postimg.org/8b08d13fl/sequence_diagram_7.jpg)](https://postimg.org/image/545oteizh/)
 
+## Eliminar un préstamo de un libro, video o sala
+
+[![sequence-diagram (8).jpg](https://s17.postimg.org/w4sqf6yr3/sequence_diagram_8.jpg)](https://postimg.org/image/7oakkpy0b/)

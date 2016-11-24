@@ -15,3 +15,4 @@
 
 * [Realización de Back-End y pruebas](Realización de Back-End y pruebas)
 * [Pruebas de Postman](Tests Rest)
+*[Diagramas de Secuencia](Diagramas de Secuencia)
